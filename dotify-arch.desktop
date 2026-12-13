@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Dotify Arch (Community)
+Comment=Music player with configurable window settings
+Comment[ru]=Музыкальный плеер с настройками окна
+Exec=dotify-arch %u
+Icon=dotify-arch
+Categories=AudioVideo;Audio;Music;Player;
+StartupWMClass=Com.dotify.app
+MimeType=x-scheme-handler/dotify;
+Terminal=false
